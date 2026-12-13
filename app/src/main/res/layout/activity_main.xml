@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingTop="6dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="2dp">
+
+        <TextView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/ic_logo"
+            android:gravity="center"
+            android:text="DX"
+            android:textColor="#FFD54A"
+            android:textSize="17sp"
+            android:textStyle="bold|italic" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DX MASTER BROWSER"
+                android:textColor="#FFFFFF"
+                android:textSize="19sp"
+                android:textStyle="bold|italic" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="👑 Browse Fast • Stay Private • Be Free"
+                android:textColor="#FFC933"
+                android:textSize="11sp"
+                android:textStyle="italic" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/btnBookmarks" style="@style/IconBtn" android:text="★" />
+        <TextView android:id="@+id/btnDownloadsTop" style="@style/IconBtn" android:text="⬇" />
+        <TextView android:id="@+id/btnMenu" style="@style/IconBtn" android:text="⋮" />
+    </LinearLayout>
+
+    <!-- Search bar -->
+    <EditText
+        android:id="@+id/searchBar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/bg_search"
+        android:hint="🔍  Search or enter URL…"
+        android:imeOptions="actionGo"
+        android:inputType="textUri"
+        android:maxLines="1"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:singleLine="true"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#9AA0C8"
+        android:textSize="15sp" />
+
+    <!-- Content -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- HOME -->
+        <LinearLayout
+            android:id="@+id/homeContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/panelsRow"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:background="@drawable/bg_ext"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/btnExtensions"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🧩"
+                    android:textSize="30sp" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Extension Manager  ZIP"
+                        android:textColor="#FFFFFF"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Install, Enable, Disable &amp; Manage"
+                        android:textColor="#C9CCEB"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnImport"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:background="@drawable/bg_btn_purple"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:text="📁 Import ZIP ›"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp">
+
+                <TextView android:id="@+id/btnSync" style="@style/ActionBtn" android:background="@drawable/bg_btn_green" android:text="🔄 Auto Sync" />
+                <TextView android:id="@+id/btnSpeaker" style="@style/ActionBtn" android:background="@drawable/bg_btn_blue" android:text="🔈 Speaker" />
+                <TextView android:id="@+id/btnCall" style="@style/ActionBtn" android:background="@drawable/bg_btn_purple" android:text="📞 Call Control" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp">
+
+                <TextView android:id="@+id/btnSettings" style="@style/ActionBtn" android:background="@drawable/bg_btn_gray" android:text="⚙ Settings" />
+                <TextView android:id="@+id/btnThemes" style="@style/ActionBtn" android:background="@drawable/bg_btn_orange" android:text="🎨 Themes" />
+                <TextView android:id="@+id/btnAbout" style="@style/ActionBtn" android:background="@drawable/bg_btn_cyan" android:text="ℹ About" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- BROWSER -->
+        <LinearLayout
+            android:id="@+id/browserContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp">
+
+                <TextView android:id="@+id/bBack" style="@style/PanelIcon" android:layout_width="0dp" android:layout_weight="1" android:text="◀" />
+                <TextView android:id="@+id/bForward" style="@style/PanelIcon" android:layout_width="0dp" android:layout_weight="1" android:text="▶" />
+                <TextView android:id="@+id/bReload" style="@style/PanelIcon" android:layout_width="0dp" android:layout_weight="1" android:text="↻" />
+                <TextView android:id="@+id/bDesktop" style="@style/PanelIcon" android:layout_width="0dp" android:layout_weight="1" android:alpha="0.5" android:text="🖥" />
+                <TextView android:id="@+id/bClose" style="@style/PanelIcon" android:layout_width="0dp" android:layout_weight="1" android:text="✕" />
+            </LinearLayout>
+
+            <ProgressBar
+                android:id="@+id/browserProgress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:max="100"
+                android:progressTint="#FF2DAA"
+                android:visibility="gone" />
+
+            <WebView
+                android:id="@+id/browserWeb"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Bottom navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_margin="8dp"
+        android:background="@drawable/bg_nav"
+        android:orientation="horizontal">
+
+        <TextView android:id="@+id/navHome" style="@style/NavItem" android:text="🏠\nHome" />
+        <TextView android:id="@+id/navBrowser" style="@style/NavItem" android:text="🌐\nBrowser" />
+        <TextView android:id="@+id/navDownloads" style="@style/NavItem" android:text="⬇\nDownloads" />
+        <TextView android:id="@+id/navExt" style="@style/NavItem" android:text="🧩\nExtensions" />
+        <TextView android:id="@+id/navMore" style="@style/NavItem" android:text="☰\nMore" />
+    </LinearLayout>
+</LinearLayout>
